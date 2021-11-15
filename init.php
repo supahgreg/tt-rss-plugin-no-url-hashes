@@ -1,6 +1,5 @@
 <?php
 class No_URL_Hashes extends Plugin {
-	private $host;
 
 	function about() {
 		return array(null,
@@ -9,8 +8,7 @@ class No_URL_Hashes extends Plugin {
 	}
 
 	function init($host) {
-		$this->host = $host;
-
+		//
 	}
 
 	function get_js() {
