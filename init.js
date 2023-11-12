@@ -1,9 +1,9 @@
 require(['dojo/_base/kernel', 'dojo/ready'], function (dojo, ready) {
 	ready(function () {
-		hash_set = function () {
-		};
-		hash_get = function () {
-		};
+		PluginHost.register(PluginHost.HOOK_INIT_COMPLETE, () => {
+			App.Hash.set = function () { };
+			App.Hash.get = function () { return {}; };
+		});
 	});
 });
 
